@@ -1,0 +1,2617 @@
+{
+ "date": "2026-12-04",
+ "interval_minutes": 20,
+ "runs": 81,
+ "first_run": "2026-12-04T00:10:44Z",
+ "last_run": "2026-12-04T23:50:37Z",
+ "resources": {
+  "2dprots": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 78685,
+   "latency_hist": [
+    0,
+    0,
+    55,
+    26,
+    0,
+    0,
+    0
+   ]
+  },
+  "3d-interacting-domains-3did": {
+   "checks": 81,
+   "up": 78,
+   "challenged": 0,
+   "down": 3,
+   "latency_sum_ms": 44920,
+   "latency_hist": [
+    0,
+    12,
+    66,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "agrold-agronomic-linked-data": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 52843,
+   "latency_hist": [
+    0,
+    6,
+    74,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "alphafold-db": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 48062,
+   "latency_hist": [
+    0,
+    26,
+    53,
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  "amtdb": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 58487,
+   "latency_hist": [
+    0,
+    6,
+    71,
+    3,
+    1,
+    0,
+    0
+   ]
+  },
+  "aniseed": {
+   "checks": 81,
+   "up": 0,
+   "challenged": 0,
+   "down": 81,
+   "latency_sum_ms": 0,
+   "latency_hist": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "annotating-princpial-splice-isoforms-appris": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 58423,
+   "latency_hist": [
+    0,
+    5,
+    76,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "aspicdb": {
+   "checks": 81,
+   "up": 0,
+   "challenged": 0,
+   "down": 81,
+   "latency_sum_ms": 0,
+   "latency_hist": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "bacdive": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 73855,
+   "latency_hist": [
+    0,
+    2,
+    55,
+    23,
+    1,
+    0,
+    0
+   ]
+  },
+  "begdb": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 116104,
+   "latency_hist": [
+    0,
+    0,
+    11,
+    63,
+    7,
+    0,
+    0
+   ]
+  },
+  "bgee": {
+   "checks": 81,
+   "up": 0,
+   "challenged": 81,
+   "down": 0,
+   "latency_sum_ms": 10275,
+   "latency_hist": [
+    79,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "bioimage-informatics-index-bise": {
+   "checks": 81,
+   "up": 80,
+   "challenged": 0,
+   "down": 1,
+   "latency_sum_ms": 64630,
+   "latency_hist": [
+    0,
+    0,
+    75,
+    5,
+    0,
+    0,
+    0
+   ]
+  },
+  "biomart": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 17657,
+   "latency_hist": [
+    56,
+    23,
+    1,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "biophysical-proteome-atlas": {
+   "checks": 81,
+   "up": 80,
+   "challenged": 0,
+   "down": 1,
+   "latency_sum_ms": 55283,
+   "latency_hist": [
+    0,
+    1,
+    78,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  "biosurfdb": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 58930,
+   "latency_hist": [
+    0,
+    9,
+    70,
+    1,
+    1,
+    0,
+    0
+   ]
+  },
+  "brenda": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 60529,
+   "latency_hist": [
+    0,
+    0,
+    81,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "cath-gene3d": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 52885,
+   "latency_hist": [
+    0,
+    13,
+    68,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "cellosaurus": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 100890,
+   "latency_hist": [
+    0,
+    0,
+    45,
+    33,
+    2,
+    0,
+    1
+   ]
+  },
+  "channelsdb": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 65152,
+   "latency_hist": [
+    0,
+    0,
+    73,
+    8,
+    0,
+    0,
+    0
+   ]
+  },
+  "chebi": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 75643,
+   "latency_hist": [
+    0,
+    4,
+    48,
+    29,
+    0,
+    0,
+    0
+   ]
+  },
+  "chembl": {
+   "checks": 81,
+   "up": 79,
+   "challenged": 0,
+   "down": 2,
+   "latency_sum_ms": 87741,
+   "latency_hist": [
+    0,
+    4,
+    42,
+    32,
+    0,
+    0,
+    1
+   ]
+  },
+  "chipsummitdb": {
+   "checks": 81,
+   "up": 79,
+   "challenged": 0,
+   "down": 2,
+   "latency_sum_ms": 58014,
+   "latency_hist": [
+    0,
+    7,
+    70,
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  "collections-and-registries-from-the-finnish-population-sisu-data-resource": {
+   "checks": 81,
+   "up": 0,
+   "challenged": 81,
+   "down": 0,
+   "latency_sum_ms": 13146,
+   "latency_hist": [
+    71,
+    8,
+    2,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "corkoakdb": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 80952,
+   "latency_hist": [
+    0,
+    0,
+    42,
+    39,
+    0,
+    0,
+    0
+   ]
+  },
+  "deep-data-portal": {
+   "checks": 81,
+   "up": 0,
+   "challenged": 0,
+   "down": 81,
+   "latency_sum_ms": 0,
+   "latency_hist": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "dgp": {
+   "checks": 81,
+   "up": 76,
+   "challenged": 5,
+   "down": 0,
+   "latency_sum_ms": 16981,
+   "latency_hist": [
+    65,
+    15,
+    0,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "disprot": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 59600,
+   "latency_hist": [
+    0,
+    6,
+    65,
+    10,
+    0,
+    0,
+    0
+   ]
+  },
+  "dmportal": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 120361,
+   "latency_hist": [
+    0,
+    0,
+    2,
+    78,
+    1,
+    0,
+    0
+   ]
+  },
+  "dolbico": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 134697,
+   "latency_hist": [
+    0,
+    0,
+    0,
+    76,
+    5,
+    0,
+    0
+   ]
+  },
+  "dome-registry": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 59214,
+   "latency_hist": [
+    0,
+    10,
+    62,
+    9,
+    0,
+    0,
+    0
+   ]
+  },
+  "dome-ml": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 61622,
+   "latency_hist": [
+    0,
+    11,
+    62,
+    6,
+    2,
+    0,
+    0
+   ]
+  },
+  "ensembl": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 70480,
+   "latency_hist": [
+    0,
+    5,
+    53,
+    23,
+    0,
+    0,
+    0
+   ]
+  },
+  "enzyme": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 101349,
+   "latency_hist": [
+    0,
+    0,
+    75,
+    2,
+    2,
+    0,
+    2
+   ]
+  },
+  "evolutionary-genealogy-of-genes-non-supervised-orthologous-groups-eggnog": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 41873,
+   "latency_hist": [
+    0,
+    56,
+    24,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  "evoppi": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 44911,
+   "latency_hist": [
+    0,
+    44,
+    33,
+    4,
+    0,
+    0,
+    0
+   ]
+  },
+  "expression-atlas": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 58053,
+   "latency_hist": [
+    0,
+    12,
+    65,
+    4,
+    0,
+    0,
+    0
+   ]
+  },
+  "faidare": {
+   "checks": 81,
+   "up": 0,
+   "challenged": 81,
+   "down": 0,
+   "latency_sum_ms": 149319,
+   "latency_hist": [
+    0,
+    0,
+    12,
+    60,
+    6,
+    1,
+    2
+   ]
+  },
+  "findbase": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 19254,
+   "latency_hist": [
+    49,
+    32,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "fireprotdb": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 92065,
+   "latency_hist": [
+    0,
+    0,
+    20,
+    61,
+    0,
+    0,
+    0
+   ]
+  },
+  "flybase": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 15960,
+   "latency_hist": [
+    63,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "galactosemia-proteins-database": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 58576,
+   "latency_hist": [
+    0,
+    1,
+    80,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "genomecrispr": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 87340,
+   "latency_hist": [
+    0,
+    0,
+    31,
+    48,
+    2,
+    0,
+    0
+   ]
+  },
+  "genomehubs": {
+   "checks": 81,
+   "up": 74,
+   "challenged": 0,
+   "down": 7,
+   "latency_sum_ms": 76202,
+   "latency_hist": [
+    0,
+    0,
+    36,
+    37,
+    1,
+    0,
+    0
+   ]
+  },
+  "genomernai": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 87111,
+   "latency_hist": [
+    0,
+    0,
+    38,
+    41,
+    2,
+    0,
+    0
+   ]
+  },
+  "genomicus": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 207790,
+   "latency_hist": [
+    0,
+    0,
+    0,
+    13,
+    67,
+    1,
+    0
+   ]
+  },
+  "globalfungi": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 79075,
+   "latency_hist": [
+    0,
+    0,
+    41,
+    40,
+    0,
+    0,
+    0
+   ]
+  },
+  "gnpis": {
+   "checks": 81,
+   "up": 0,
+   "challenged": 81,
+   "down": 0,
+   "latency_sum_ms": 126148,
+   "latency_hist": [
+    0,
+    5,
+    27,
+    42,
+    4,
+    1,
+    2
+   ]
+  },
+  "go-annotation-goa": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 45077,
+   "latency_hist": [
+    0,
+    31,
+    47,
+    3,
+    0,
+    0,
+    0
+   ]
+  },
+  "gwas-central": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 137831,
+   "latency_hist": [
+    0,
+    0,
+    1,
+    72,
+    7,
+    1,
+    0
+   ]
+  },
+  "hamap": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 107763,
+   "latency_hist": [
+    0,
+    0,
+    50,
+    28,
+    1,
+    0,
+    2
+   ]
+  },
+  "hcvivdb": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 98076,
+   "latency_hist": [
+    0,
+    0,
+    14,
+    67,
+    0,
+    0,
+    0
+   ]
+  },
+  "hervd": {
+   "checks": 81,
+   "up": 79,
+   "challenged": 0,
+   "down": 2,
+   "latency_sum_ms": 92270,
+   "latency_hist": [
+    0,
+    0,
+    22,
+    55,
+    2,
+    0,
+    0
+   ]
+  },
+  "hgnc": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 35320,
+   "latency_hist": [
+    16,
+    28,
+    37,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "hla-ligand-atlas": {
+   "checks": 81,
+   "up": 0,
+   "challenged": 0,
+   "down": 81,
+   "latency_sum_ms": 0,
+   "latency_hist": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "hmtdb": {
+   "checks": 81,
+   "up": 0,
+   "challenged": 0,
+   "down": 81,
+   "latency_sum_ms": 0,
+   "latency_hist": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "htp": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 91394,
+   "latency_hist": [
+    0,
+    0,
+    24,
+    57,
+    0,
+    0,
+    0
+   ]
+  },
+  "human-protein-atlas-hpa": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 64147,
+   "latency_hist": [
+    0,
+    0,
+    74,
+    7,
+    0,
+    0,
+    0
+   ]
+  },
+  "idsm": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 81737,
+   "latency_hist": [
+    0,
+    0,
+    34,
+    47,
+    0,
+    0,
+    0
+   ]
+  },
+  "imgt": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 64163,
+   "latency_hist": [
+    0,
+    0,
+    74,
+    6,
+    1,
+    0,
+    0
+   ]
+  },
+  "intermine": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 22497,
+   "latency_hist": [
+    39,
+    41,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  "interpro": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 39117,
+   "latency_hist": [
+    14,
+    24,
+    41,
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  "iptgxdbs": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 63801,
+   "latency_hist": [
+    0,
+    1,
+    75,
+    4,
+    1,
+    0,
+    0
+   ]
+  },
+  "iresite": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 49620,
+   "latency_hist": [
+    0,
+    17,
+    64,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "italian-covid-19-data-portal": {
+   "checks": 81,
+   "up": 0,
+   "challenged": 0,
+   "down": 81,
+   "latency_sum_ms": 0,
+   "latency_hist": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "itsonedb": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 158274,
+   "latency_hist": [
+    0,
+    0,
+    5,
+    54,
+    22,
+    0,
+    0
+   ]
+  },
+  "iuphar-bps-guide-to-pharmacology": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 107455,
+   "latency_hist": [
+    0,
+    0,
+    16,
+    61,
+    4,
+    0,
+    0
+   ]
+  },
+  "jaspar": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 163353,
+   "latency_hist": [
+    0,
+    0,
+    1,
+    48,
+    31,
+    1,
+    0
+   ]
+  },
+  "licebase": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 62202,
+   "latency_hist": [
+    0,
+    1,
+    80,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "macpepdb": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 57469,
+   "latency_hist": [
+    0,
+    8,
+    73,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "marine-metagenomics-portal-mmp": {
+   "checks": 81,
+   "up": 0,
+   "challenged": 0,
+   "down": 81,
+   "latency_sum_ms": 0,
+   "latency_hist": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "massbank": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 49305,
+   "latency_hist": [
+    0,
+    21,
+    59,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "matrixdb": {
+   "checks": 81,
+   "up": 0,
+   "challenged": 0,
+   "down": 81,
+   "latency_sum_ms": 0,
+   "latency_hist": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "mediadive": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 93157,
+   "latency_hist": [
+    0,
+    0,
+    21,
+    59,
+    1,
+    0,
+    0
+   ]
+  },
+  "meltdb": {
+   "checks": 81,
+   "up": 0,
+   "challenged": 0,
+   "down": 81,
+   "latency_sum_ms": 0,
+   "latency_hist": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "mem": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 551732,
+   "latency_hist": [
+    0,
+    0,
+    0,
+    1,
+    27,
+    49,
+    4
+   ]
+  },
+  "metabolic-atlas": {
+   "checks": 81,
+   "up": 0,
+   "challenged": 81,
+   "down": 0,
+   "latency_sum_ms": 44892,
+   "latency_hist": [
+    2,
+    17,
+    61,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  "metanetx": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 106753,
+   "latency_hist": [
+    0,
+    0,
+    7,
+    72,
+    2,
+    0,
+    0
+   ]
+  },
+  "metaphors": {
+   "checks": 81,
+   "up": 78,
+   "challenged": 0,
+   "down": 3,
+   "latency_sum_ms": 102886,
+   "latency_hist": [
+    0,
+    0,
+    23,
+    52,
+    1,
+    2,
+    0
+   ]
+  },
+  "mgnify": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 38118,
+   "latency_hist": [
+    21,
+    20,
+    36,
+    4,
+    0,
+    0,
+    0
+   ]
+  },
+  "mhc-motif-atlas": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 40151,
+   "latency_hist": [
+    2,
+    48,
+    29,
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  "micro-ctvlab": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 310087,
+   "latency_hist": [
+    0,
+    0,
+    0,
+    0,
+    80,
+    1,
+    0
+   ]
+  },
+  "microbe-atlas": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 46162,
+   "latency_hist": [
+    1,
+    13,
+    67,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "mint": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 108656,
+   "latency_hist": [
+    0,
+    0,
+    13,
+    66,
+    2,
+    0,
+    0
+   ]
+  },
+  "mirgenedb": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 44061,
+   "latency_hist": [
+    0,
+    30,
+    51,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "mitozoa": {
+   "checks": 81,
+   "up": 0,
+   "challenged": 0,
+   "down": 81,
+   "latency_sum_ms": 0,
+   "latency_hist": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "mobidb": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 117046,
+   "latency_hist": [
+    0,
+    0,
+    8,
+    66,
+    7,
+    0,
+    0
+   ]
+  },
+  "molgenis": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 10479,
+   "latency_hist": [
+    77,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "molmedb": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 71126,
+   "latency_hist": [
+    0,
+    0,
+    64,
+    17,
+    0,
+    0,
+    0
+   ]
+  },
+  "nextstrain": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 19528,
+   "latency_hist": [
+    44,
+    36,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "norine": {
+   "checks": 81,
+   "up": 0,
+   "challenged": 0,
+   "down": 81,
+   "latency_sum_ms": 0,
+   "latency_hist": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "ocean-gene-atlas": {
+   "checks": 81,
+   "up": 64,
+   "challenged": 0,
+   "down": 17,
+   "latency_sum_ms": 109021,
+   "latency_hist": [
+    0,
+    0,
+    1,
+    52,
+    11,
+    0,
+    0
+   ]
+  },
+  "olida": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 48557,
+   "latency_hist": [
+    0,
+    13,
+    68,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "oma": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 49306,
+   "latency_hist": [
+    1,
+    36,
+    43,
+    0,
+    0,
+    1,
+    0
+   ]
+  },
+  "omics-discovery-index-omicsdi": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 71533,
+   "latency_hist": [
+    0,
+    1,
+    58,
+    22,
+    0,
+    0,
+    0
+   ]
+  },
+  "omnipath": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 35661,
+   "latency_hist": [
+    0,
+    66,
+    15,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "ompdb": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 96789,
+   "latency_hist": [
+    0,
+    1,
+    25,
+    50,
+    5,
+    0,
+    0
+   ]
+  },
+  "opentargets-platform": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 20110,
+   "latency_hist": [
+    45,
+    36,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "orphadata": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 133321,
+   "latency_hist": [
+    0,
+    1,
+    31,
+    13,
+    36,
+    0,
+    0
+   ]
+  },
+  "orphanet": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 58840,
+   "latency_hist": [
+    0,
+    14,
+    54,
+    13,
+    0,
+    0,
+    0
+   ]
+  },
+  "orthodb": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 34022,
+   "latency_hist": [
+    8,
+    49,
+    24,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "pandrugs": {
+   "checks": 81,
+   "up": 75,
+   "challenged": 0,
+   "down": 6,
+   "latency_sum_ms": 39863,
+   "latency_hist": [
+    0,
+    14,
+    61,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "parameciumdb": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 135138,
+   "latency_hist": [
+    0,
+    0,
+    6,
+    61,
+    14,
+    0,
+    0
+   ]
+  },
+  "paxdb": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 53076,
+   "latency_hist": [
+    2,
+    7,
+    72,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "pdbtm": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 113272,
+   "latency_hist": [
+    0,
+    0,
+    3,
+    75,
+    3,
+    0,
+    0
+   ]
+  },
+  "ped": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 55940,
+   "latency_hist": [
+    0,
+    7,
+    68,
+    6,
+    0,
+    0,
+    0
+   ]
+  },
+  "phi-base": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 115070,
+   "latency_hist": [
+    0,
+    0,
+    9,
+    71,
+    1,
+    0,
+    0
+   ]
+  },
+  "phylomedb": {
+   "checks": 81,
+   "up": 78,
+   "challenged": 0,
+   "down": 3,
+   "latency_sum_ms": 105272,
+   "latency_hist": [
+    0,
+    1,
+    54,
+    8,
+    13,
+    2,
+    0
+   ]
+  },
+  "pickle": {
+   "checks": 81,
+   "up": 60,
+   "challenged": 0,
+   "down": 21,
+   "latency_sum_ms": 685083,
+   "latency_hist": [
+    0,
+    0,
+    1,
+    2,
+    6,
+    15,
+    36
+   ]
+  },
+  "pippa": {
+   "checks": 81,
+   "up": 0,
+   "challenged": 0,
+   "down": 81,
+   "latency_sum_ms": 0,
+   "latency_hist": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "plantsdb": {
+   "checks": 81,
+   "up": 0,
+   "challenged": 0,
+   "down": 81,
+   "latency_sum_ms": 0,
+   "latency_hist": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "pmdb": {
+   "checks": 81,
+   "up": 0,
+   "challenged": 0,
+   "down": 81,
+   "latency_sum_ms": 0,
+   "latency_hist": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "polarprotdb": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 137405,
+   "latency_hist": [
+    0,
+    0,
+    5,
+    66,
+    9,
+    1,
+    0
+   ]
+  },
+  "pombase": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 57458,
+   "latency_hist": [
+    0,
+    8,
+    70,
+    3,
+    0,
+    0,
+    0
+   ]
+  },
+  "progenetix": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 73912,
+   "latency_hist": [
+    0,
+    0,
+    60,
+    21,
+    0,
+    0,
+    0
+   ]
+  },
+  "prosite": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 83154,
+   "latency_hist": [
+    0,
+    0,
+    62,
+    18,
+    0,
+    0,
+    1
+   ]
+  },
+  "reactome": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 26452,
+   "latency_hist": [
+    13,
+    61,
+    7,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "redidb": {
+   "checks": 81,
+   "up": 0,
+   "challenged": 0,
+   "down": 81,
+   "latency_sum_ms": 0,
+   "latency_hist": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "rediportal": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 82959,
+   "latency_hist": [
+    5,
+    14,
+    37,
+    14,
+    11,
+    0,
+    0
+   ]
+  },
+  "remap": {
+   "checks": 81,
+   "up": 69,
+   "challenged": 0,
+   "down": 12,
+   "latency_sum_ms": 156002,
+   "latency_hist": [
+    0,
+    0,
+    0,
+    7,
+    62,
+    0,
+    0
+   ]
+  },
+  "repeatsdb": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 59289,
+   "latency_hist": [
+    0,
+    6,
+    66,
+    8,
+    1,
+    0,
+    0
+   ]
+  },
+  "rexdb": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 31705,
+   "latency_hist": [
+    13,
+    54,
+    14,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "rfam": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 63340,
+   "latency_hist": [
+    0,
+    0,
+    74,
+    7,
+    0,
+    0,
+    0
+   ]
+  },
+  "rhea": {
+   "checks": 81,
+   "up": 0,
+   "challenged": 81,
+   "down": 0,
+   "latency_sum_ms": 11169,
+   "latency_hist": [
+    76,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "riboseq-org": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 27319,
+   "latency_hist": [
+    17,
+    57,
+    6,
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "rna-central": {
+   "checks": 81,
+   "up": 78,
+   "challenged": 0,
+   "down": 3,
+   "latency_sum_ms": 913439,
+   "latency_hist": [
+    0,
+    1,
+    29,
+    4,
+    3,
+    8,
+    33
+   ]
+  },
+  "sabio-rk": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 51771,
+   "latency_hist": [
+    0,
+    23,
+    53,
+    5,
+    0,
+    0,
+    0
+   ]
+  },
+  "salmobase": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 47393,
+   "latency_hist": [
+    0,
+    19,
+    62,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "sars-cov-2-db": {
+   "checks": 81,
+   "up": 0,
+   "challenged": 0,
+   "down": 81,
+   "latency_sum_ms": 0,
+   "latency_hist": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "sibils": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 55569,
+   "latency_hist": [
+    0,
+    9,
+    68,
+    4,
+    0,
+    0,
+    0
+   ]
+  },
+  "sider": {
+   "checks": 81,
+   "up": 15,
+   "challenged": 0,
+   "down": 66,
+   "latency_sum_ms": 14258,
+   "latency_hist": [
+    0,
+    0,
+    12,
+    3,
+    0,
+    0,
+    0
+   ]
+  },
+  "signor": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 100239,
+   "latency_hist": [
+    0,
+    0,
+    7,
+    74,
+    0,
+    0,
+    0
+   ]
+  },
+  "silva": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 53325,
+   "latency_hist": [
+    0,
+    7,
+    74,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "smart": {
+   "checks": 81,
+   "up": 79,
+   "challenged": 0,
+   "down": 2,
+   "latency_sum_ms": 82638,
+   "latency_hist": [
+    0,
+    0,
+    29,
+    50,
+    0,
+    0,
+    0
+   ]
+  },
+  "spliceaid-f": {
+   "checks": 81,
+   "up": 0,
+   "challenged": 0,
+   "down": 81,
+   "latency_sum_ms": 0,
+   "latency_hist": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "srna-portal-workflow": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 43134,
+   "latency_hist": [
+    0,
+    32,
+    49,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "stamps": {
+   "checks": 81,
+   "up": 0,
+   "challenged": 0,
+   "down": 81,
+   "latency_sum_ms": 0,
+   "latency_hist": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "string": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 36983,
+   "latency_hist": [
+    0,
+    63,
+    18,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "sulfatlas": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 113826,
+   "latency_hist": [
+    0,
+    0,
+    9,
+    64,
+    8,
+    0,
+    0
+   ]
+  },
+  "swicz": {
+   "checks": 81,
+   "up": 0,
+   "challenged": 0,
+   "down": 81,
+   "latency_sum_ms": 0,
+   "latency_hist": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "swiss-model-repository": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 52235,
+   "latency_hist": [
+    0,
+    18,
+    61,
+    1,
+    1,
+    0,
+    0
+   ]
+  },
+  "swisslipids": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 91610,
+   "latency_hist": [
+    0,
+    0,
+    28,
+    52,
+    1,
+    0,
+    0
+   ]
+  },
+  "swissregulon": {
+   "checks": 81,
+   "up": 0,
+   "challenged": 0,
+   "down": 81,
+   "latency_sum_ms": 0,
+   "latency_hist": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "tabloid-proteome": {
+   "checks": 81,
+   "up": 0,
+   "challenged": 0,
+   "down": 81,
+   "latency_sum_ms": 0,
+   "latency_hist": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "tflink": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 12407,
+   "latency_hist": [
+    75,
+    6,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "the-b6-database": {
+   "checks": 81,
+   "up": 0,
+   "challenged": 0,
+   "down": 81,
+   "latency_sum_ms": 0,
+   "latency_hist": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "tmalphafold": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 124923,
+   "latency_hist": [
+    0,
+    0,
+    4,
+    68,
+    9,
+    0,
+    0
+   ]
+  },
+  "topdb": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 97568,
+   "latency_hist": [
+    0,
+    0,
+    24,
+    55,
+    2,
+    0,
+    0
+   ]
+  },
+  "training-metrics-database": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 41274,
+   "latency_hist": [
+    0,
+    39,
+    42,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "translational-medicine-data-catalog-tmdc": {
+   "checks": 81,
+   "up": 80,
+   "challenged": 0,
+   "down": 1,
+   "latency_sum_ms": 77180,
+   "latency_hist": [
+    0,
+    1,
+    45,
+    34,
+    0,
+    0,
+    0
+   ]
+  },
+  "tstmp": {
+   "checks": 81,
+   "up": 0,
+   "challenged": 0,
+   "down": 81,
+   "latency_sum_ms": 0,
+   "latency_hist": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "unicatdb": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 87385,
+   "latency_hist": [
+    0,
+    0,
+    20,
+    61,
+    0,
+    0,
+    0
+   ]
+  },
+  "unilectin": {
+   "checks": 81,
+   "up": 22,
+   "challenged": 0,
+   "down": 59,
+   "latency_sum_ms": 13931,
+   "latency_hist": [
+    0,
+    5,
+    16,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  "uniprotkb": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 42138,
+   "latency_hist": [
+    0,
+    27,
+    54,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "unitmp": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 68016,
+   "latency_hist": [
+    0,
+    1,
+    63,
+    17,
+    0,
+    0,
+    0
+   ]
+  },
+  "utrdb-utrsite": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 107493,
+   "latency_hist": [
+    0,
+    0,
+    12,
+    66,
+    3,
+    0,
+    0
+   ]
+  },
+  "validatordb": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 109943,
+   "latency_hist": [
+    0,
+    0,
+    18,
+    56,
+    6,
+    1,
+    0
+   ]
+  },
+  "valtrendsdb": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 64041,
+   "latency_hist": [
+    0,
+    0,
+    73,
+    7,
+    1,
+    0,
+    0
+   ]
+  },
+  "veupathdb": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 19043,
+   "latency_hist": [
+    52,
+    29,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "viralzone": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 83166,
+   "latency_hist": [
+    0,
+    1,
+    74,
+    4,
+    1,
+    0,
+    1
+   ]
+  },
+  "wataa": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 68970,
+   "latency_hist": [
+    0,
+    5,
+    62,
+    14,
+    0,
+    0,
+    0
+   ]
+  },
+  "wheatis": {
+   "checks": 81,
+   "up": 0,
+   "challenged": 81,
+   "down": 0,
+   "latency_sum_ms": 88671,
+   "latency_hist": [
+    4,
+    13,
+    54,
+    7,
+    0,
+    1,
+    2
+   ]
+  },
+  "wikipathways": {
+   "checks": 81,
+   "up": 0,
+   "challenged": 81,
+   "down": 0,
+   "latency_sum_ms": 17074,
+   "latency_hist": [
+    61,
+    19,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "yeastract": {
+   "checks": 81,
+   "up": 81,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 53573,
+   "latency_hist": [
+    0,
+    8,
+    73,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ }
+}
